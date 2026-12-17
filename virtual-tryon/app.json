@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "virtual-tryon",
+    "slug": "virtual-tryon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.syleshwaran.virtualtryon",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Virtual Try-On to access your photos so you can choose a picture of yourself.",
+          "cameraPermission": "Allow Virtual Try-On to use your camera so you can take a picture of yourself."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow Virtual Try-On to access your photos.",
+          "savePhotosPermission": "Allow Virtual Try-On to save your preview photo to your gallery.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ]
+    ]
+  }
+}
